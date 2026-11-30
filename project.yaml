@@ -1,0 +1,44 @@
+# ==============================================================================
+# Project Metadata & Semantic Identity (project.yaml)
+# 自动由 gproject 本地扫描建档生成；请按需补充 why 与 relations。
+# ==============================================================================
+
+schema_version: 1
+id: "LifeOS"
+name: "LifeOS MVP (任务闭环版)"
+summary: "这是一个基于\"六层架构\"设计的个人生活管理系统最小可行性产品 (MVP)。"
+why: ""
+
+status: active
+type: repository
+maturity: experimental
+
+scope:
+  type: repository
+  ref: null
+
+repo:
+  provider: github
+  owner: epodak
+  name: "LifeOS"
+  default_branch: "main"
+
+workspace:
+  preferred_name: "LifeOS"
+  locations:
+    windows:
+      - "D:/_AI/10_DOING/LifeOS"
+
+relations:
+  belongs_to: []
+  related: []
+
+capabilities:
+  stack: []
+  tags:
+    - "doing"
+
+agent:
+  docs_portal: "docs/README.md"
+  sync_to_catalog: true
+  generated_by: "gproject-local-bootstrap"
